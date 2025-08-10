@@ -1,0 +1,11 @@
+# java-supabase-demo
+
+This project integrates Supabase with a Next.js frontend.
+
+## Setup
+
+```bash
+git clone https://github.com/Lana1ove/java-supabase-demo.git
+cd java-supabase-demo
+npm install
+npm run dev

@@ -1,1 +1,0 @@
-# java-supabase-demo
